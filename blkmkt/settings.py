@@ -1,9 +1,12 @@
 """
-Django settings for blkmkt project.
+Django settings for e-Soko.
 """
 
 from pathlib import Path
 import os
+from django.core import mail
+from dotenv import load_dotenv
+load_dotenv()  # Load environment variables from .env file
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -105,6 +108,14 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 LOGIN_REDIRECT_URL = "home"  # Login Redirect To Homepage
 LOGOUT_REDIRECT_URL = "home"  # Logout Redirect To Login Page
 
+# password reset email settings
 EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend" # new
+EMAIL_HOST = "smtp.gmail.com" # new
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True 
+EMAIL_HOST_USER = mail
+# EMAIL_HOST_PASSWORD = mail_pass
+DEFAULT_FROM_EMAIL = mail
+EMAIL_SUBJECT_PREFIX = "[e-Soko] Passsword Recovery"   
 
 # STATIC_URL = ''

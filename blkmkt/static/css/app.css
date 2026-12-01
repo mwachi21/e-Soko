@@ -12,3 +12,19 @@ body{
 footer{
     margin-top: auto;
 }
+
+/* Flow（フロー）は WebGL 描画。CSS はスポット配置を radial-gradient の重ねで近似した静的版です。 */
+
+.gradient {
+  background-color: #0B1B3A;
+  background-image:
+    radial-gradient(at 20% 26%, #00F5A0 0px, transparent 62%),
+    radial-gradient(at 80% 22%, #00D9F5 0px, transparent 62%),
+    radial-gradient(at 72% 80%, #7B61FF 0px, transparent 62%),
+    radial-gradient(at 24% 76%, #0B1B3A 0px, transparent 62%);
+  aspect-ratio: 16 / 9;
+}
+
+/* スタイル: Neon（仕上げは Canvas 描画） / 質感: Smooth / スケール 50% / ゆがみ 55% */
+/* 元の色: #00F5A0, #00D9F5, #7B61FF, #0B1B3A */
+/* テキスト: なし */

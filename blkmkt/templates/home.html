@@ -4,7 +4,7 @@
 
 {% block content %}
 
-{% include "slide-1.html" %}
+
 
 <div class="hero bg-base-200 min-h-screen">
   <div class="hero-content text-center">
@@ -13,7 +13,10 @@
       <p class="py-6">
         Your one-stop Uderground Marketplace  to Sell or Buy your products and enjoy a seamless shopping experience.</p>
 {% if user.is_authenticated %}</p>
-Hi {{ user.username }}!
+
+ <!-- Success Greet -->
+
+ <div id="greeting"></div>{{ user.username }}!
     <form action="{% url 'logout' %}" method="post">
         {% csrf_token %}
         <img class="w-32 h-32 md:h-auto rounded-full" src="{{ user.profile.image.url }}">
