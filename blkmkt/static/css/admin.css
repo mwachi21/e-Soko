@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  --blk-bg: #f5f7fb;
+  --blk-card: #ffffff;
+  --blk-accent: #7c3aed;
+  --blk-accent-deep: #5b21b6;
+  --blk-text: #111827;
+  --blk-muted: #4b5563;
+}
+
+body {
+  background: linear-gradient(180deg, #f8fafc 0%, var(--blk-bg) 100%);
+  color: var(--blk-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#header,
+.module,
+.dashboard .module,
+.calendarbox,
+.title,
+#content {
+  border-radius: 14px;
+}
+
+#header {
+  background: linear-gradient(135deg, var(--blk-accent) 0%, var(--blk-accent-deep) 100%);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.18);
+}
+
+#branding h1 a,
+#user-tools a,
+#nav-sidebar a,
+.breadcrumb a,
+.submit-row a,
+.button,
+button,
+input[type="submit"] {
+  color: var(--blk-text);
+}
+
+#branding h1 a {
+  color: #fff;
+  font-weight: 700;
+}
+
+.module {
+  background: var(--blk-card);
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.module h2,
+.module caption,
+.inline-group h2 {
+  background: #f3f4f6;
+  color: var(--blk-text);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#nav-sidebar {
+  background: var(--blk-card);
+  border-right: 1px solid #e5e7eb;
+}
+
+#content-related {
+  background: var(--blk-card);
+  border: 1px solid #e5e7eb;
+}

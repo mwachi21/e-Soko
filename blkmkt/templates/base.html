@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+  <link rel="shortcut icon" href="/media/favicon.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <meta charset="utf-8">
+  {% comment %} <script src="{% static 'js/main.js' %}"></script> {% endcomment %}
+  <title>{% block title %}Template{% endblock %}</title>
+</head>
+
+<body>
+  
+  {% include "navbar.html" %}
+  
+    {% block content %}
+    {% endblock %}
+
+    {% comment %} Footer  {% endcomment %}
+
+
+  <p class="p-1 center">&copy; 2026 - <script>document.write(new Date().getFullYear())</script> BlkMkt. All rights reserved.</p> 
+    <script src="{% static 'js/app.js' %}"></script>
+
+</body>
+</html>
